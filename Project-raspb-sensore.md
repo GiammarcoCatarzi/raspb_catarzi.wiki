@@ -1,6 +1,6 @@
 ### tutorial specifiche del progetto
 
-## **?PHP **
+## ** PHP **
 # Apre la porta seriale e legge una riga controllando che cia inserito tutto correttamente rimuovendo i caratteri che non servono. Alla prende la data del sistema.
 
 ## **Index.html**
